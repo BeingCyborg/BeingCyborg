@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Sayed Hossain Jobayer
 
-### Data Analytics Engineer · AI & Automation · Researcher
+### Data Professional · Business Intelligence · AI & Automation
 
 <p>
   <a href="https://www.linkedin.com/in/shjobayer/" target="_blank">
@@ -28,11 +28,7 @@
 
 ### About Me
 
-- 🔭 **Data Analytics Engineer at Babylon Group** — building SQL/Python data pipelines, executive Power BI (DAX) dashboards, and automated reporting workflows (**5–6 hrs → ~20 min**).
-- 🎓 Pursuing a **Professional MSc in AI & Data Engineering** at the **University of Dhaka**; BSc in CSE from **United International University** (2025).
-- 🧠 Previously **AI Training Specialist & Code Evaluator at Scale AI** (RLHF, Python/SQL/HTML evaluation, SWE-Agent rubrics).
-- 📄 Published **6 peer-reviewed research papers** across **Elsevier, IEEE, Springer, and IET**, including two Q1 journal papers on federated learning and blockchain-based medical imaging.
-- 🌐 Explore my work at **[shjobayer.vercel.app](https://shjobayer.vercel.app/)**. 
+Data Professional specializing in end-to-end data solutions, from extraction and cleaning to advanced visualization. Backed by strong technical proficiency in SQL, Python, and BI platforms. Experienced in designing scalable reporting models, integrating automated workflows, and translating complex data into clear, strategic insights that enhance day-to-day business efficiency. Proven ability to develop robust data pipelines and automate manual processes to drive continuous operational improvements.
 
 ---
 
@@ -75,11 +71,11 @@
 
 ### Selected Publications
 
-- **[FVCM-Net: Interpretable Privacy-Preserved Attention Driven Lung Cancer Detection](https://www.sciencedirect.com/science/article/abs/pii/S1746809425012303)** — *Elsevier (Q1), 2025*  
+- **[FVCM-Net: Interpretable Privacy-Preserved Attention Driven Lung Cancer Detection](https://doi.org/10.1016/j.bspc.2025.108719)** — *Elsevier (Q1), 2025*  
   Federated learning + CBAM attention + ensemble learning achieving **98.26% accuracy** and **97.37% F1-score**, with SHAP & HiRes-CAM explainability.
 - **[Decentralized Medical Image Sharing: A Blockchain Based Approach with Subject Sensitive Hashing](https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/blc2.70009)** — *IET Blockchain Journal (Q1), 2025*  
   IPFS + smart contracts + DNN-based Subject Sensitive Hashing achieving **98% correctness**.
-- **Deep Learning for Identification of Skin Diseases: Emphasizing on Arsenic-Induced Skin Conditions** — *IEEE, 2024*  
+- **[Deep Learning for Identification of Skin Diseases: Emphasizing on Arsenic-Induced Skin Conditions](https://ieeexplore.ieee.org/document/11021807)** — *IEEE, 2024*  
   Custom CNN with self-attention (`ARS-CNNSA`) achieving **91% accuracy** and **90% F1-score**.
 
 ---
